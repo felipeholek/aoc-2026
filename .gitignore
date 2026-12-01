@@ -1,0 +1,20 @@
+# Personal AoC inputs: the creator asks that they not be redistributed
+inputs/
+
+# Gradle / build
+.gradle/
+build/
+.kotlin/
+
+# IntelliJ (only the shared run configurations are committed)
+.idea/*
+!.idea/runConfigurations/
+*.iml
+*.iws
+out/
+
+# Secrets
+.env
+
+# macOS
+.DS_Store
