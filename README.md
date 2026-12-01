@@ -1,6 +1,6 @@
 # aoc-2026
 
-Advent of Code 2026 in Java.
+[Advent of Code 2026](https://adventofcode.com/) in Java.
 
 Code is always a fun exercise, so no bots allowed in here 🚫🤖
 
